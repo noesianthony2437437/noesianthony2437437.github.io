@@ -1,2 +1,2 @@
-# noesianthony2437437.github.io
+# Thumbify.github.io
 YouTube Thumbnail Design website
