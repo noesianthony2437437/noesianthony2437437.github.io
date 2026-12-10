@@ -1,2 +1,2 @@
-# Thumbify.github.io
+# ThumbLabz.github.io
 YouTube Thumbnail Design website
